@@ -34,7 +34,7 @@ const DesktopNav = async () => {
           key={id}
           href={path as typeof Link.prototype.href}
           className="relative text-16px500 p-2 
-          hover:rounded-md text-black  hover:bg-gray-100 font-inter "
+          hover:rounded-md text-black  hover:bg-gray-100 font-inter transition-all duration-300 ease-in-out transform"
         >
           {label}
         </Link>
