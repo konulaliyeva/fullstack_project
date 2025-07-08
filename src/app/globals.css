@@ -40,4 +40,9 @@
     color: #202939;
     font-family: var(--font-bai-inter), sans-serif;
   }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
 }

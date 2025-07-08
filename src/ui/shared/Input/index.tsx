@@ -29,7 +29,7 @@ const Input = ({
             props?.disabled ? "bg-gray-100" : "bg-gray-50 text-black"
           }`,
           hasMethods && methods.formState.errors[name]
-            ? "border-red"
+            ? "border-red-500"
             : "border-softBlack",
         ].join(" ")}
       >
