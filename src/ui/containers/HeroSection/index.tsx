@@ -1,4 +1,3 @@
-import VideoSrc from "@public/video/animation.mp4";
 import "./style.css";
 import { UpArrowSVG } from "@public/vectors";
 import { getTranslations } from "next-intl/server";
@@ -15,7 +14,7 @@ export default async function HeroSection() {
       {/* Background Video */}
       <video
         className="absolute inset-0 w-full h-full object-cover z-0"
-        src={VideoSrc}
+        src="/video/animation.mp4"
         autoPlay
         loop
         muted
