@@ -1,15 +1,14 @@
 /** @type {import('next').NextConfig} */
-import type { Configuration as WebpackConfig } from "webpack";
 
 // import withVideos from "next-videos";
 import createNextIntlPlugin from "next-intl/plugin";
-const withVideos = require("next-videos");
+import type { NextConfig } from "next";
 
 const withNextIntl = createNextIntlPlugin();
 
-const baseConfig = {
-  webpack(config: WebpackConfig) {
-    config.module?.rules?.push({
+const baseConfig: NextConfig = {
+  webpack(config) {
+    config.module.rules.push({
       test: /\.svg$/,
       use: ["@svgr/webpack"],
     });
@@ -28,4 +27,4 @@ const baseConfig = {
   },
 };
 
-export default withNextIntl(withVideos(baseConfig));
+export default withNextIntl(baseConfig);

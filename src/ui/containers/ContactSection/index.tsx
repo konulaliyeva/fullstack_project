@@ -52,7 +52,7 @@ const ContactSection = async () => {
           <ContactUsForm />
         </div>
 
-        <div className="relative w-full bg-brand-800 py-5 px-10 rounded-[28px] max-desktop:mt-12 max-tablet:mb-24">
+        <div className="relative w-full bg-brand-800 py-8 px-10 rounded-[28px] max-desktop:mt-12 max-tablet:mb-24">
           <div className="flex max-desktop:flex-col justify-between">
             <div className="flex flex-col">
               <div>
