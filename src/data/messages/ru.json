@@ -61,7 +61,7 @@
     "email": "Email",
     "phoneNumber": "Ваш номер телефона",
     "uploadCV": "Загрузите ваше резюме",
-    "fileInfo": "Макс. 5 МБ, формат PDF, DOCX",
+    "fileInfo": "Макс. 3 МБ, формат PDF, DOCX",
     "share": "Поделиться",
     "copyLink": "Скопировать ссылку",
     "jobDescription": "Job Description",
@@ -222,7 +222,7 @@
     "content": "Произошла ошибка",
     "validationError": "Это поле обязательно для заполнения!",
     "invalidEmail": "Неверный адрес электронной почты!",
-    "fileSizeExceeded": "Размер файла не должен превышать 5MB!",
+    "fileSizeExceeded": "Размер файла не должен превышать 3MB!",
     "onlyPdfAllowed": "Допускаются только PDF файлы!"
   },
   "ScrollSections": {

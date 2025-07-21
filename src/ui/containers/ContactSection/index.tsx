@@ -18,7 +18,7 @@ const ContactSection = async () => {
     },
     {
       title: t("email"),
-      detail: "info@aztelco.az",
+      detail: "info@onesolution.az",
     },
     {
       title: t("office"),

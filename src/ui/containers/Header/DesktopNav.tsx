@@ -16,12 +16,12 @@ const DesktopNav = async () => {
       | "/"
       | "/#about";
   }[] = [
+    { id: 1, label: t("navigation.about"), path: "/#about" },
     {
-      id: 1,
+      id: 2,
       label: t("navigation.services"),
       path: "/#services",
     },
-    { id: 2, label: t("navigation.about"), path: "/#about" },
 
     { id: 3, label: t("navigation.partners"), path: "/#partners" },
     { id: 4, label: t("navigation.career"), path: "/careers" },

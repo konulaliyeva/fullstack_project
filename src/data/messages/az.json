@@ -59,10 +59,10 @@
     "otherVacancies": "Digər vakansiyalar",
     "name": " Adınız",
     "surname": "Soyadınız",
-    "email": "Email",
+    "email": "E-mail",
     "phoneNumber": "Telefon nömrəniz",
     "uploadCV": "CV-nizi əlavə edin",
-    "fileInfo": "Max. 5 mb, format PDF, DOCX",
+    "fileInfo": "Max. 3 mb, format PDF, DOCX",
     "share": "Paylaş",
     "copyLink": "Linki kopyala"
   },
@@ -184,7 +184,7 @@
       "sub": "üçün dəyərlidir"
     },
     "description": "Diam ultrices odio ornare sollicitudin habitant viverra ornare. Quis amet cras suspendisse convallis fames.",
-    "email": "Email",
+    "email": "E-mail",
     "phone": "Telefon",
     "office": "Ofis",
     "address": "Bakı, Heydər Əliyev pr. 152, AZ1029, Çinar Plaza",
@@ -192,7 +192,7 @@
     "contactUs": "Bizə yazın",
     "name": " Ad, soyadınız",
     "phoneNumber": "Telefon nömrəniz",
-    "writeYourEmail": "Email adresiniz",
+    "writeYourEmail": "E-mail adresiniz",
     "writeYourMessage": "Mesajınız",
     "send": "Göndər",
     "successMessage": "Müraciətiniz uğurla tamamlandı"
@@ -218,8 +218,8 @@
     "backToHome": "Əsas səhifəyə keç",
     "content": "Xəta baş verdi",
     "validationError": "Bu xana doldurulmalıdır!",
-    "invalidEmail": "Email düzgün deyil!",
-    "fileSizeExceeded": "Faylın ölçüsü maksimum 5MB olmalıdır!",
+    "invalidEmail": "E-mail düzgün deyil!",
+    "fileSizeExceeded": "Faylın ölçüsü maksimum 3MB olmalıdır!",
     "onlyPdfAllowed": "Yalnız PDF fayllar qəbul olunur!"
   },
   "ScrollSections": {
