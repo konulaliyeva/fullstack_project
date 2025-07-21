@@ -24,6 +24,7 @@ const MobileHeader = () => {
   };
 
   const navLinks = [
+    { id: 1, label: t("navigation.about"), path: "/#about" },
     {
       id: 2,
       label: t("navigation.services"),

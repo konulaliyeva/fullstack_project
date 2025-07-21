@@ -61,7 +61,7 @@
     "email": "Email",
     "phoneNumber": "Your phone number",
     "uploadCV": "Upload your CV",
-    "fileInfo": "Max. 5 MB, format PDF, DOCX",
+    "fileInfo": "Max. 3 MB, format PDF, DOCX",
     "share": "Share",
     "copyLink": "Copy link",
     "jobDescription": "Job Description",
@@ -222,7 +222,7 @@
     "content": "Error occurred",
     "validationError": "This field is required!",
     "invalidEmail": "Invalid email address!",
-    "fileSizeExceeded": "File size must not exceed 5MB!",
+    "fileSizeExceeded": "File size must not exceed 3MB!",
     "onlyPdfAllowed": "Only PDF files are allowed!"
   },
   "ScrollSections": {

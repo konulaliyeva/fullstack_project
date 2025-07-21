@@ -34,10 +34,12 @@ const Header = async () => {
           >
             <div className="flex items-center sm:w-auto relative group/item overflow-hidden">
               <div className="whitespace-nowrap flex items-center gap-x-2 transform group-hover/item:-translate-y-10 transition duration-500 ease-in-out text-16px600">
-                {t("contactUs")} <UpArrowSVG />
+                {t("contactUs")}{" "}
+                <UpArrowSVG className="transform rotate-[135deg]" />
               </div>
               <div className="whitespace-nowrap absolute flex items-center gap-x-2 transform translate-y-full group-hover/item:translate-y-0 opacity-0 group-hover:opacity-100 transition duration-500 ease-in-out text-16px600">
-                {t("contactUs")} <UpArrowSVG />
+                {t("contactUs")}{" "}
+                <UpArrowSVG className="transform rotate-[135deg]" />
               </div>
             </div>
           </Link>

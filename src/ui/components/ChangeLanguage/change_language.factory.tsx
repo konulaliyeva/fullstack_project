@@ -56,7 +56,7 @@ const ChangeLanguageFactory = () => {
           </div>
           <div
             className={cn(
-              "absolute top-14 -left-1 bg-white text-gray-800 border border-gray-300 overflow-hidden p-1 rounded-xl duration-500 ease-in-out",
+              "absolute top-14 -left-12 bg-white text-gray-800 border border-gray-300 overflow-hidden p-1 rounded-xl duration-500 ease-in-out",
               isOpen ? "max-h-[150px] opacity-100" : "max-h-0 opacity-0 hidden"
             )}
           >

@@ -56,10 +56,10 @@ const CareersPageContainer = async () => {
   return (
     <div className="relative  bg-white px-20 max-mobile:px-4 max-laptop:mb-16 mb-60 ">
       <div className="relative z-10 py-10">
-        <h1 className="mb-16 text-64px700 font-bai text-gray-800 ">
-          {t("title")}
-        </h1>
-        {/* <p className="text-gray-500 font-inter text-20px500 mt-2 mb-16">{t("description")}</p> */}
+        <h1 className="text-64px700 font-bai text-gray-800 ">{t("title")}</h1>
+        <p className="text-gray-500 font-inter text-20px500 mt-2 mb-16">
+          {t("description")}
+        </p>
         <div className="grid grid-cols-4 max-mobile:grid-cols-1 max-tablet:grid-cols-1 max-laptop:grid-cols-2 gap-6 max-desktop:mb-32">
           {careers.map((job) => (
             <CareerCard

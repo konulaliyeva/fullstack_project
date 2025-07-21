@@ -32,7 +32,7 @@ export default async function ServicesSection() {
           <p className="max-laptop:text-48px700 text-64px700 ">
             {t("ourServices.servicesTitle")}
           </p>
-          <p className="max-laptop:text-18px500 text-18px500 text-gray-600 font-inter w-1/3 max-laptop:w-full max-tablet:text-center">
+          <p className="max-laptop:text-18px500 text-center text-18px500 text-gray-600 font-inter w-1/2 max-laptop:w-full ">
             {t("ourServices.servicesDescription")}
           </p>
         </div>
