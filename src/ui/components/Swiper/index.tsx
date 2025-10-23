@@ -6,22 +6,31 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import Image from "next/image";
-import AdveraImage from "@public/images/Advera.jpg";
-import AzbaImage from "@public/images/azba.png";
-import AZGSImage from "@public/images/azerbaijanGorundServices.jpg";
-import AzinvesttechImage from "@public/images/Azinvesttech.png";
-import ConstructionEngImage from "@public/images/constructionEng.png";
-import RentalServicesImage from "@public/images/rentalservices.png";
+import RedHearts from "@public/images/1.png";
+import Judo from "@public/images/2.png";
+import Azerpoct from "@public/images/3.png";
+import Azintelecom from "@public/images/4.png";
+import Azercell from "@public/images/5.png";
+import Radiotezlik from "@public/images/6.png";
+import Socar from "@public/images/7.png";
+import BlueCaspian from "@public/images/8.png";
+import IktLab from "@public/images/9.png";
+import Aztelekom from "@public/images/10.png";
+
 import { useTranslations } from "next-intl";
 
 export default function SwiperComponent() {
   const images = [
-    AdveraImage,
-    AzbaImage,
-    AZGSImage,
-    AzinvesttechImage,
-    ConstructionEngImage,
-    RentalServicesImage,
+    RedHearts,
+    Judo,
+    Azerpoct,
+    Azintelecom,
+    Azercell,
+    Radiotezlik,
+    Socar,
+    BlueCaspian,
+    IktLab,
+    Aztelekom,
   ];
   const ts = useTranslations("ScrollSections");
 
