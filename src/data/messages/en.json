@@ -1,10 +1,10 @@
 {
   "HomePage": {
     "title": {
-      "main": "We take",
-      "sub": "technology to the top "
+      "main": "Quality in every project,",
+      "sub": "precision and trust"
     },
-    "description": "We are building the connection of the future with a strong infrastructure in mobile communication towers, fiber-optic networks, and technical support.",
+    "description": "With our professional engineers and many years of experience, we provide an individual approach and sustainable results for every project.",
     "contactUs": "Contact us",
     "about": "About us",
     "ourServicesTitle": "Our services",
@@ -20,23 +20,23 @@
       "contact": "Contact"
     },
     "aboutSection": {
-      "description": "Installation, operation, and technical support services for mobile communication towers",
+      "description": "Professional and Reliable Solutions in Construction, Engineering, and Renovation",
       "detailTitle": "Why do we do this work?",
-      "detailDescription1": "We believe that sustainable and high-quality communication is one of the fundamental pillars of the modern world. Proper construction and uninterrupted operation of telecommunication infrastructure ensure the sustainable development of society, business, and technology.",
-      "detailDescription2": "With technical expertise and field experience, our team contributes to the secure, efficient, and sustainable deployment of communication services both domestically and internationally. In every project, our goal is to create reliable connectivity and high service standards for our clients."
+      "detailDescription1": "Since 2022, One Solution LLC has been operating in the fields of construction, engineering, and renovation. Our company has implemented numerous projects in both the public and private sectors, contributing to the modernization of infrastructure and the renewal of social and technological facilities. Our main goal is to combine quality, sustainability, and innovation in every project to deliver the most optimal solutions for our clients.",
+      "detailDescription2": "It should be especially emphasized that One Solution LLC proudly takes an active part, together with the 'Red Hearts' Foundation, in the construction of individual residential houses for the families of martyrs and citizens who lost their health in the battles for the territorial integrity of Azerbaijan, thereby contributing to strengthening their social protection."
     },
 
     "ourServices": {
       "servicesTitle": "Services",
-      "servicesDescription": "One Solution provides innovative services across various sectors. We apply a strategic and professional approach to every project.",
-      "towerInstallationServices": "Tower Installation",
-      "towerInstallationServicesDetail1": "Design and installation of mobile communication towers in various types of locations.",
-      "maintenanceServices": "Operation and Maintenance",
-      "maintenanceServicesDetail1": "Licensing of IT equipment, sale and installation of software solutions.",
-      "ITsolutionsServices": "Network Design and Planning",
-      "ITsolutionsServicesDetail1": "Network planning and tower placement analysis based on area-specific needs.",
-      "monitoringServices": "Network Monitoring and Diagnostics",
-      "monitoringServicesDetail1": "Establishment of systems for remote monitoring and diagnostics of towers."
+      "servicesDescription": "Our work is based on the client’s goals and modern technological standards. We remain committed to the principles of quality, precision, and reliability in every project.",
+      "towerInstallationServices": "Construction and Building",
+      "towerInstallationServicesDetail1": "We carry out the construction of residential, administrative, and industrial facilities on a turnkey basis.",
+      "maintenanceServices": "Repair and Restoration",
+      "maintenanceServicesDetail1": "In the renovation and restoration of existing facilities, aesthetics and functionality are our main priorities.",
+      "ITsolutionsServices": "Design and Engineering",
+      "ITsolutionsServicesDetail1": "We provide design and engineering solutions in accordance with technological standards.",
+      "monitoringServices": "Telecommunication and Infrastructure",
+      "monitoringServicesDetail1": "We create modern infrastructure by installing fiber-optic lines, communication, and network systems."
     }
   },
   "AboutPage": {
@@ -189,7 +189,7 @@
     "description": "Diam ultrices odio ornare sollicitudin habitant viverra ornare. Quis amet cras suspendisse convallis fames.",
     "email": "Email",
     "phone": "Phone",
-    "office": "Office",
+    "office": "Address",
     "address": "152 Heydar Aliyev Avenue, AZ1029, Chinar Plaza, Baku",
     "socialMedia": "Our Social Media",
     "contactUs": "Contact Us",

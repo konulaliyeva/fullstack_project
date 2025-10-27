@@ -11,8 +11,7 @@ const ContactSection = async () => {
       title: t("phone"),
       detail: (
         <div>
-          <p>+994 12 345 67 89</p>
-          <p>+994 98 765 43 21</p>
+          <p>+994102524041</p>
         </div>
       ),
     },
@@ -52,7 +51,7 @@ const ContactSection = async () => {
           <ContactUsForm />
         </div>
 
-        <div className="relative w-full bg-brand-800 py-8 px-10 rounded-[28px] max-desktop:mt-12 max-tablet:mb-24">
+        <div className="relative w-full bg-brand-800 py-12 min-monitor:py-16 px-10 rounded-[28px] max-desktop:mt-12 max-tablet:mb-24">
           <div className="flex max-desktop:flex-col justify-between">
             <div className="flex flex-col">
               <div>
@@ -64,7 +63,7 @@ const ContactSection = async () => {
                     <div className="text-brand-300 text-16px500">
                       {item.title}
                     </div>
-                    <div className="text-white text-20px500 w-4/5 pb-6">
+                    <div className="text-white text-20px500 pb-6 ">
                       {item.detail}
                     </div>
                   </div>

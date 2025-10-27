@@ -1,10 +1,10 @@
 {
   "HomePage": {
     "title": {
-      "main": "Texnologiyanı",
-      "sub": "zirvəyə daşıyırıq "
+      "main": "Hər layihədə keyfiyyət,",
+      "sub": "dəqiqlik və etibar"
     },
-    "description": "Mobil rabitə qüllələri, fiberoptik şəbəkələr və texniki dəstək sahəsində güclü infrastrukturla gələcəyin əlaqəsini qururuq.",
+    "description": "Peşəkar mühəndislərimiz və çoxillik təcrübəmizlə hər bir layihəyə fərdi yanaşma və davamlı nəticə təqdim edirik.",
     "contactUs": "Bizə yazın",
     "about": "Haqqımızda",
     "ourServicesTitle": "Xidmətlərimiz",
@@ -20,22 +20,22 @@
       "contact": "Əlaqə"
     },
     "aboutSection": {
-      "description": "Mobil rabitə qüllələrinin quraşdırılması, istismarı və texniki dəstək xidmətləri",
+      "description": "İnşaat, Mühəndislik və Təmir-Bərpa Sahəsində Peşəkar və Etibarlı Həllər",
       "detailTitle": "Niyə bu işi görürük?",
-      "detailDescription1": "Biz inanırıq ki, davamlı və keyfiyyətli rabitə müasir dünyanın əsas təməl sütunlarından biridir. Telekommunikasiya infrastrukturunun düzgün qurulması və fasiləsiz işləməsi cəmiyyətin, biznesin və texnologiyanın dayanıqlı inkişafını təmin edir.",
-      "detailDescription2": "Komandamız, texniki bilik və sahə təcrübəsi ilə, ölkə daxilində və xaricində rabitə xidmətlərinin təhlükəsiz, səmərəli və davamlı şəkildə qurulmasına töhfə verir. Hər layihədə məqsədimiz - müştərilərimiz üçün etibarlı əlaqə və yüksək xidmət standartları yaratmaqdır."
+      "detailDescription1": "One Solution MMC 2022-ci ildən etibarən inşaat, mühəndislik və təmir-bərpa sahələrində fəaliyyət göstərir. Şirkətimiz dövlət və özəl sektorda çoxsaylı layihələr həyata keçirərək, infrastrukturun müasirləşdirilməsinə, sosial və texnoloji obyektlərin yenilənməsinə töhfə vermişdir.Bizim əsas məqsədimiz — hər bir layihədə keyfiyyət, dayanıqlılıq və innovasiyanı birləşdirərək, sifarişçilərə ən optimal həlləri təqdim etməkdir.",
+      "detailDescription2": "Xüsusi vurğulanmalıdır ki, Azərbaycanın ərazi bütövlüyü uğrunda döyüşlərdə sağlamlıq imkanlarını itirən vətəndaşların və şəhid ailələrinin sosial müdafiəsinin gücləndirilməsi istiqamətində One Solution MMC olaraq “Qırmızı Ürəklər” Fondu ilə birgə şəhid ailələri üçün fərdi yaşayış evlərinin tikintisində fəal iştirak etdiyimizi qürurla vurğulamaq istərdik."
     },
     "ourServices": {
       "servicesTitle": "Xidmətlər",
-      "servicesDescription": "One Solution, müxtəlif sahələr üzrə innovativ xidmətlər göstərir. Hər bir layihəyə strateji və peşəkar yanaşma tətbiq edirik",
-      "towerInstallationServices": "Qüllə Quraşdırılması",
-      "towerInstallationServicesDetail1": "Müxtəlif tipli ərazilərdə mobil rabitə qüllələrinin layihələndirilməsi və montaj işləri.",
-      "maintenanceServices": "İstismar və Baxım ",
-      "maintenanceServicesDetail1": "İT avadanlıqlarının lisenziyalanması, proqram təminatı satışı və quraşdırılması",
-      "ITsolutionsServices": "Şəbəkə Dizaynı və Planlaşdırma",
-      "ITsolutionsServicesDetail1": "Ərazinin ehtiyaclarına uyğun şəbəkə planlaması və qüllə yerləşimi üzrə analiz.",
-      "monitoringServices": "Şəbəkə Dizaynı və Planlaşdırma",
-      "monitoringServicesDetail1": "Qüllələrin uzaqdan izlənməsi və diaqnostikası üçün sistemlərin qurulması."
+      "servicesDescription": "Fəaliyyətimiz sifarişçinin məqsədinə və müasir texnoloji standartlara əsaslanır.Hər layihədə keyfiyyət, dəqiqlik və etibar prinsiplərinə sadiq qalırıq.",
+      "towerInstallationServices": "Tikinti və İnşaat",
+      "towerInstallationServicesDetail1": "Yaşayış, inzibati və sənaye obyektlərinin tikintisini “açar təhvili” prinsipi ilə həyata keçiririk.",
+      "maintenanceServices": "Təmir və Bərpa",
+      "maintenanceServicesDetail1": "Mövcud obyektlərin yenilənməsi və bərpasında estetiklik və funksionallıq əsas prioritetimizdir.",
+      "ITsolutionsServices": "Layihələndirmə və Mühəndislik",
+      "ITsolutionsServicesDetail1": "Texnoloji standartlara uyğun layihə və mühəndislik həlləri təqdim edirik.",
+      "monitoringServices": "Telekommunikasiya və İnfrastruktur",
+      "monitoringServicesDetail1": "Fiber-optik xətlər, rabitə və şəbəkə sistemlərinin qurulması ilə müasir infrastruktur yaradırıq."
     }
   },
   "AboutPage": {
@@ -184,15 +184,15 @@
       "sub": "üçün dəyərlidir"
     },
     "description": "Diam ultrices odio ornare sollicitudin habitant viverra ornare. Quis amet cras suspendisse convallis fames.",
-    "email": "E-mail",
+    "email": "Email",
     "phone": "Telefon",
-    "office": "Ofis",
-    "address": "Bakı, Heydər Əliyev pr. 152, AZ1029, Çinar Plaza",
+    "office": "Ünvan",
+    "address": "STN Business Center,Ələsgər Qayıbov 10",
     "socialMedia": "Sosial medialarımız",
     "contactUs": "Bizə yazın",
     "name": " Ad, soyadınız",
     "phoneNumber": "Telefon nömrəniz",
-    "writeYourEmail": "E-mail adresiniz",
+    "writeYourEmail": "Email adresiniz",
     "writeYourMessage": "Mesajınız",
     "send": "Göndər",
     "successMessage": "Müraciətiniz uğurla tamamlandı"
@@ -206,7 +206,7 @@
       "career": "Karyera",
       "contact": "Əlaqə"
     },
-    "address": "Bakı, Heydər Əliyev pr. 152, AZ1029, Çinar Plaza",
+    "address": "STN Business Center,Ələsgər Qayıbov 10",
     "copyright": "Bütün hüquqlar qorunur",
     "designedBy": "Hazırlayan"
   },
@@ -218,7 +218,7 @@
     "backToHome": "Əsas səhifəyə keç",
     "content": "Xəta baş verdi",
     "validationError": "Bu xana doldurulmalıdır!",
-    "invalidEmail": "E-mail düzgün deyil!",
+    "invalidEmail": "Email düzgün deyil!",
     "fileSizeExceeded": "Faylın ölçüsü maksimum 3MB olmalıdır!",
     "onlyPdfAllowed": "Yalnız PDF fayllar qəbul olunur!"
   },
