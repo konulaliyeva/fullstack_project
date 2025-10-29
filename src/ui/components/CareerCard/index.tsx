@@ -33,7 +33,7 @@ const CareerCard: React.FC<CareerCardProps> = ({ title, id, location }) => {
     >
       <div className="absolute bottom-0 left-0 w-full h-0 bg-brand-800 rounded-[20px] z-0 transition-all duration-500 ease-in-out group-hover:h-full" />
       <div
-        className="absolute bottom-24 left-[15%] transform translate-y-24 group-hover:translate-y-0 scale-75 opacity-0 group-hover:scale-100
+        className="absolute bottom-26 left-[15%] transform translate-y-24 group-hover:translate-y-0 scale-75 opacity-0 group-hover:scale-100
                 group-hover:opacity-100 transition-all duration-500 ease-in-out w-10 h-10"
       >
         <ServicesBgSVG />
