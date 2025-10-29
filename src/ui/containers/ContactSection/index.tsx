@@ -42,9 +42,9 @@ const ContactSection = async () => {
           <p> {t("title.main")}</p>
           <p> {t("title.sub")}</p>
         </div>
-        <p className="max-desktop:text-18px500 max-tablet:text-16px500 text-18px500 text-gray-600 font-inter w-1/3 text-center max-desktop:w-full max-tablet:text-center">
+        {/* <p className="max-desktop:text-18px500 max-tablet:text-16px500 text-18px500 text-gray-600 font-inter w-1/3 text-center max-desktop:w-full max-tablet:text-center">
           {t("description")}
-        </p>
+        </p> */}
       </div>
       <div className="flex max-desktop:flex-col items-start gap-x-12 z-1">
         <div className="bg-white w-full ">

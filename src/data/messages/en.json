@@ -28,7 +28,8 @@
 
     "ourServices": {
       "servicesTitle": "Services",
-      "servicesDescription": "Our work is based on the client’s goals and modern technological standards. We remain committed to the principles of quality, precision, and reliability in every project.",
+      "servicesDescription1": "Our work is based on the client’s goals and modern technological standards.",
+      "servicesDescription2": "We remain committed to the principles of quality, precision, and reliability in every project.",
       "towerInstallationServices": "Construction and Building",
       "towerInstallationServicesDetail1": "We carry out the construction of residential, administrative, and industrial facilities on a turnkey basis.",
       "maintenanceServices": "Repair and Restoration",
@@ -58,7 +59,7 @@
     "successMessage": "Application submitted successfully",
     "name": "Your name",
     "surname": "Your surname",
-    "email": "Email",
+    "email": "Your email address",
     "phoneNumber": "Your phone number",
     "uploadCV": "Upload your CV",
     "fileInfo": "Max. 3 MB, format PDF, DOCX",
@@ -190,7 +191,7 @@
     "email": "Email",
     "phone": "Phone",
     "office": "Address",
-    "address": "152 Heydar Aliyev Avenue, AZ1029, Chinar Plaza, Baku",
+    "address": "STN Business Center, Ələsgər Qayıbov 10",
     "socialMedia": "Our Social Media",
     "contactUs": "Contact Us",
     "name": "Your name and surname",
@@ -209,7 +210,7 @@
       "career": "Career",
       "contact": "Contact"
     },
-    "address": "152 Heydar Aliyev Avenue, AZ1029, Chinar Plaza, Baku",
+    "address": "STN Business Center, Ələsgər Qayıbov 10",
     "copyright": "All rights reserved",
     "designedBy": "Designed by"
   },

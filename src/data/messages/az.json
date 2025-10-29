@@ -22,12 +22,13 @@
     "aboutSection": {
       "description": "İnşaat, Mühəndislik və Təmir-Bərpa Sahəsində Peşəkar və Etibarlı Həllər",
       "detailTitle": "Niyə bu işi görürük?",
-      "detailDescription1": "One Solution MMC 2022-ci ildən etibarən inşaat, mühəndislik və təmir-bərpa sahələrində fəaliyyət göstərir. Şirkətimiz dövlət və özəl sektorda çoxsaylı layihələr həyata keçirərək, infrastrukturun müasirləşdirilməsinə, sosial və texnoloji obyektlərin yenilənməsinə töhfə vermişdir.Bizim əsas məqsədimiz — hər bir layihədə keyfiyyət, dayanıqlılıq və innovasiyanı birləşdirərək, sifarişçilərə ən optimal həlləri təqdim etməkdir.",
+      "detailDescription1": "One Solution MMC 2022-ci ildən etibarən inşaat, mühəndislik və təmir-bərpa sahələrində fəaliyyət göstərir. Şirkətimiz dövlət və özəl sektorda çoxsaylı layihələr həyata keçirərək, infrastrukturun müasirləşdirilməsinə, sosial və texnoloji obyektlərin yenilənməsinə töhfə vermişdir. Bizim əsas məqsədimiz — hər bir layihədə keyfiyyət, dayanıqlılıq və innovasiyanı birləşdirərək, sifarişçilərə ən optimal həlləri təqdim etməkdir.",
       "detailDescription2": "Xüsusi vurğulanmalıdır ki, Azərbaycanın ərazi bütövlüyü uğrunda döyüşlərdə sağlamlıq imkanlarını itirən vətəndaşların və şəhid ailələrinin sosial müdafiəsinin gücləndirilməsi istiqamətində One Solution MMC olaraq “Qırmızı Ürəklər” Fondu ilə birgə şəhid ailələri üçün fərdi yaşayış evlərinin tikintisində fəal iştirak etdiyimizi qürurla vurğulamaq istərdik."
     },
     "ourServices": {
       "servicesTitle": "Xidmətlər",
-      "servicesDescription": "Fəaliyyətimiz sifarişçinin məqsədinə və müasir texnoloji standartlara əsaslanır.Hər layihədə keyfiyyət, dəqiqlik və etibar prinsiplərinə sadiq qalırıq.",
+      "servicesDescription1": "Fəaliyyətimiz sifarişçinin məqsədinə və müasir texnoloji standartlara əsaslanır.",
+      "servicesDescription2": "Hər layihədə keyfiyyət, dəqiqlik və etibar prinsiplərinə sadiq qalırıq.",
       "towerInstallationServices": "Tikinti və İnşaat",
       "towerInstallationServicesDetail1": "Yaşayış, inzibati və sənaye obyektlərinin tikintisini “açar təhvili” prinsipi ilə həyata keçiririk.",
       "maintenanceServices": "Təmir və Bərpa",
@@ -59,7 +60,7 @@
     "otherVacancies": "Digər vakansiyalar",
     "name": " Adınız",
     "surname": "Soyadınız",
-    "email": "E-mail",
+    "email": "Email adresiniz",
     "phoneNumber": "Telefon nömrəniz",
     "uploadCV": "CV-nizi əlavə edin",
     "fileInfo": "Max. 3 mb, format PDF, DOCX",
@@ -187,7 +188,7 @@
     "email": "Email",
     "phone": "Telefon",
     "office": "Ünvan",
-    "address": "STN Business Center,Ələsgər Qayıbov 10",
+    "address": "STN Business Center, Ələsgər Qayıbov 10",
     "socialMedia": "Sosial medialarımız",
     "contactUs": "Bizə yazın",
     "name": " Ad, soyadınız",

@@ -31,7 +31,7 @@ export default async function HeroSection() {
           <span className="block">{t("title.sub")}</span>
         </h1>
 
-        <p className="text-18px400 font-inter mb-6 md:mb-8 max-w-xl md:max-w-3xl">
+        <p className="text-18px400 font-inter mb-6 md:mb-8 max-w-3xl">
           {t("description")}
         </p>
 

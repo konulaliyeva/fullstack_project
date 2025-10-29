@@ -1,4 +1,4 @@
-import { PeopleSVG, ServicesBgSVG } from "@public/vectors";
+import { ServicesBgSVG } from "@public/vectors";
 import { getTranslations } from "next-intl/server";
 
 export default async function ServicesSection() {
@@ -19,7 +19,6 @@ export default async function ServicesSection() {
       description: [t("ourServices.ITsolutionsServicesDetail1")],
     },
     {
-      icon: <PeopleSVG />,
       title: t("ourServices.monitoringServices"),
       description: [t("ourServices.monitoringServicesDetail1")],
     },
@@ -32,9 +31,10 @@ export default async function ServicesSection() {
           <p className="max-laptop:text-48px700 text-64px700 ">
             {t("ourServices.servicesTitle")}
           </p>
-          <p className="max-laptop:text-18px500 text-center text-18px500 text-gray-600 font-inter w-1/2 max-laptop:w-full ">
-            {t("ourServices.servicesDescription")}
-          </p>
+          <div className="max-laptop:text-18px500 text-center text-18px500 text-gray-600 font-inter w-1/2 max-laptop:w-full ">
+            <p> {t("ourServices.servicesDescription1")}</p>
+            <p> {t("ourServices.servicesDescription2")}</p>
+          </div>
         </div>
 
         <div className="grid grid-cols-2 max-tablet:grid-cols-1 gap-4">
@@ -52,9 +52,11 @@ export default async function ServicesSection() {
 
               <div className="relative z-10 flex flex-col gap-4 ">
                 <div
-                  className="absolute -bottom-14 left-[30%] max-desktop:left-[10%] max-laptop:left-[10%]
- transform translate-y-24 group-hover:translate-y-0 scale-75 opacity-0 group-hover:scale-100
-                group-hover:opacity-100  transition-all duration-500 ease-in-out w-10 h-10"
+                  className={`absolute ${
+                    index === 2 ? "-bottom-38" : "-bottom-32"
+                  } left-[30%] max-desktop:left-[10%] max-laptop:left-[10%]
+  transform translate-y-24 group-hover:translate-y-0 scale-75 opacity-0 group-hover:scale-100
+  group-hover:opacity-100  transition-all duration-500 ease-in-out`}
                 >
                   <ServicesBgSVG />
                 </div>
@@ -65,7 +67,7 @@ export default async function ServicesSection() {
 
                 {/* Description */}
                 <div className="text-base font-inter text-gray-700 py-3 group-hover:text-white">
-                  <ul className="list-disc pl-5">
+                  <ul className="">
                     {service.description.map((item, index) => (
                       <li key={index}>{item}</li>
                     ))}
