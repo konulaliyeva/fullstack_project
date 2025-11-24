@@ -21,7 +21,7 @@
     },
     "aboutSection": {
       "description": "Professional and Reliable Solutions in Construction, Engineering, and Renovation",
-      "detailTitle": "Why do we do this work?",
+      "detailTitle": "Who are we?",
       "detailDescription1": "Since 2022, One Solution LLC has been operating in the fields of construction, engineering, and renovation. Our company has implemented numerous projects in both the public and private sectors, contributing to the modernization of infrastructure and the renewal of social and technological facilities. Our main goal is to combine quality, sustainability, and innovation in every project to deliver the most optimal solutions for our clients.",
       "detailDescription2": "It should be especially emphasized that One Solution LLC proudly takes an active part, together with the 'Red Hearts' Foundation, in the construction of individual residential houses for the families of martyrs and citizens who lost their health in the battles for the territorial integrity of Azerbaijan, thereby contributing to strengthening their social protection."
     },
@@ -52,7 +52,7 @@
   },
   "CareersPage": {
     "title": "Career",
-    "description": "Sem lacus, erat venenatis, vestibulum gravida dolor tellu",
+    "description": "Join us to become a member of our professional and dynamic team",
     "applyForVacancy": "Apply for vacancy",
     "apply": "Apply",
     "otherVacancies": "Other vacancies",
