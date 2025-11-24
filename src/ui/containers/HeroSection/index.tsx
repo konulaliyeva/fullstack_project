@@ -52,7 +52,7 @@ export default async function HeroSection() {
           </Link>
 
           <Link
-            href={"/#about" as typeof Link.prototype.href}
+            href={"/#services" as typeof Link.prototype.href}
             className="bg-white/10 border-2 border-white/10 text-white rounded-full h-12 sm:h-14 px-6 flex items-center"
           >
             <div className="flex items-center relative group overflow-hidden font-inter">
