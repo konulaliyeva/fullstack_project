@@ -23,16 +23,26 @@ const MobileHeader = () => {
     setIsOpen(false);
   };
 
-  const navLinks = [
+  const navLinks: {
+    id: number;
+    label: string;
+    path:
+      | "/#services"
+      | "/#partners"
+      | "/careers"
+      | "/#contact"
+      | "/"
+      | "/#about";
+  }[] = [
     { id: 1, label: t("navigation.about"), path: "/#about" },
     {
       id: 2,
       label: t("navigation.services"),
-      href: "/#services",
+      path: "/#services",
     },
-    { id: 3, label: t("navigation.partners"), href: "/#partners" },
-    { id: 4, label: t("navigation.career"), href: "/careers", subLinks: [] },
-    { id: 5, label: t("navigation.contact"), href: "/#contact", subLinks: [] },
+
+    { id: 3, label: t("navigation.partners"), path: "/#partners" },
+    { id: 4, label: t("navigation.career"), path: "/careers" },
   ];
   const locale = useLocale();
 
@@ -62,10 +72,10 @@ const MobileHeader = () => {
           </div>
 
           <nav className="flex flex-col my-6 space-y-2 fon-inter pb-14">
-            {navLinks.map(({ id, label, href }) => (
+            {navLinks.map(({ id, label, path }) => (
               <div key={id}>
                 <Link
-                  href={href as typeof Link.prototype.href}
+                  href={path as typeof Link.prototype.href}
                   onClick={closeMenu}
                   className="flex justify-between text-16px500 text-base border-b border-gray-200 items-center group/item p-3 text-left hover:bg-gray-100"
                 >
