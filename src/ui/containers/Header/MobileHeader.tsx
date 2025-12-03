@@ -72,12 +72,15 @@ const MobileHeader = () => {
           </div>
 
           <nav className="flex flex-col my-6 space-y-2 fon-inter pb-14">
+            <h1 className="text-36px700 pb-6">
+              <span> {t("titleMobile")}</span>
+            </h1>
             {navLinks.map(({ id, label, path }) => (
               <div key={id}>
                 <Link
                   href={path as typeof Link.prototype.href}
                   onClick={closeMenu}
-                  className="flex justify-between text-16px500 text-base border-b border-gray-200 items-center group/item p-3 text-left hover:bg-gray-100"
+                  className="flex justify-between text-16px500 text-base border-b border-gray-200 items-center group/item p-5 text-left hover:bg-gray-100"
                 >
                   {label}
                   <CheckSVG
