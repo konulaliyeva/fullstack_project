@@ -1,21 +1,33 @@
-FROM node:20 as build
+# Build stage
+FROM node:20-alpine AS build
+WORKDIR /app
 
-WORKDIR /usr/src/app
-
-# Copy package.json and package-lock.json to the working directory
 COPY package*.json ./
+RUN rm -f package-lock.json && npm install
 
-# Install dependencies
-RUN npm install
-
-# Copy the rest of the application code
 COPY . .
-
-# Build the application
 RUN npm run build
 
-# Expose the port that your application runs on (default is 3000 for Next.js)
+# Production stage
+FROM node:20-alpine AS production
+WORKDIR /app
+
+RUN addgroup -S nodejs && adduser -S nextjs -G nodejs
+
+# Remove npm to reduce vulnerabilities
+RUN rm -rf /usr/local/lib/node_modules/npm \
+           /usr/local/bin/npm \
+           /usr/local/bin/npx \
+           /usr/local/bin/corepack
+
+COPY --from=build --chown=nextjs:nodejs /app/.next/standalone ./
+COPY --from=build --chown=nextjs:nodejs /app/.next/static ./.next/static
+COPY --from=build --chown=nextjs:nodejs /app/public ./public
+
+USER nextjs
 EXPOSE 3000
 
-# Specify the command to run your application
-CMD ["npm", "start"]
+ENV NODE_ENV=production
+ENV HOSTNAME="0.0.0.0"
+
+CMD ["node", "server.js"]
