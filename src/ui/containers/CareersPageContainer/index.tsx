@@ -29,28 +29,6 @@ const CareersPageContainer = async () => {
       logo: "/logos/aztelco.png", // Path to company logo
       postedAt: vacancies("2.date"),
     },
-    {
-      id: 3,
-      title: vacancies("3.title"),
-      category: vacancies("3.category"),
-      location: vacancies("3.location"),
-      company: "AzTelco MMC",
-      locationType: vacancies("3.locType"),
-      type: vacancies("3.employmentType"),
-      logo: "/logos/aztelco.png", // Path to company logo
-      postedAt: vacancies("3.date"),
-    },
-    {
-      id: 4,
-      title: vacancies("3.title"),
-      category: vacancies("3.category"),
-      location: vacancies("3.location"),
-      company: "AzTelco MMC",
-      locationType: vacancies("3.locType"),
-      type: vacancies("3.employmentType"),
-      logo: "/logos/aztelco.png", // Path to company logo
-      postedAt: vacancies("3.date"),
-    },
   ];
 
   return (

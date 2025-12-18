@@ -52,11 +52,11 @@ const CareersDetailPageContainer = async ({
             <p className="text-gray-500 text-16px500 leading-relaxed mb-4">
               {currentVacancy?.desc}
             </p>
-            <ul className="list-disc pl-6 text-gray-500 text-16px500 space-y-1">
-              {currentVacancy?.vacancyDetail.map((detail, i) => (
+            {/* <ul className="text-gray-500 text-16px500 ">
+              {currentVacancy?.requiredSkills.map((detail, i) => (
                 <li key={i}>{detail}</li>
               ))}
-            </ul>
+            </ul> */}
           </section>
 
           {/* Requirements */}
@@ -70,7 +70,16 @@ const CareersDetailPageContainer = async ({
               ))}
             </ul>
           </section>
-
+          <section>
+            <h2 className="text-24px600 text-gray-800 mb-4">
+              {t("requiredSkills")}
+            </h2>
+            <ul className="list-disc pl-6 text-gray-500 text-16px500 space-y-1">
+              {currentVacancy?.requiredSkills.map((detail, i) => (
+                <li key={i}>{detail}</li>
+              ))}
+            </ul>
+          </section>
           {/* Share Section */}
           <div className="flex items-center gap-4 my-6">
             <span className=" text-24px600 text-gray-800 font-inter">

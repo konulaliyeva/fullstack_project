@@ -11,13 +11,13 @@ const ContactSection = async () => {
       title: t("phone"),
       detail: (
         <div>
-          <p>+994102524041</p>
+          <p>+994558810410</p>
         </div>
       ),
     },
     {
       title: t("email"),
-      detail: "info@onesolution.az",
+      detail: "info@onesolutions.az",
     },
     {
       title: t("office"),

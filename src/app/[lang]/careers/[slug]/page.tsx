@@ -10,7 +10,7 @@ export type VacancyDataModel = {
   locType: string;
   employmentType: string;
   date: string;
-  vacancyDetail: string[];
+  requiredSkills: string[];
   responsibilities: string[];
 } | null;
 export type CareerItem = {
@@ -35,7 +35,7 @@ const CareersDetailPage = async ({
   const vacancies = await getTranslations("Vacancies");
   const CareersMockData1 = await getTranslations("CareersMockData1");
   const CareersMockData2 = await getTranslations("CareersMockData2");
-  const CareersMockData3 = await getTranslations("CareersMockData3");
+  // const CareersMockData3 = await getTranslations("CareersMockData3");
 
   const careers = [
     {
@@ -60,28 +60,6 @@ const CareersDetailPage = async ({
       logo: "/logos/aztelco.png", // Path to company logo
       postedAt: vacancies("2.date"),
     },
-    {
-      id: 3,
-      title: vacancies("3.title"),
-      category: vacancies("3.category"),
-      location: vacancies("3.location"),
-      company: "AzTelco MMC",
-      locationType: vacancies("3.locType"),
-      type: vacancies("3.employmentType"),
-      logo: "/logos/aztelco.png", // Path to company logo
-      postedAt: vacancies("3.date"),
-    },
-    {
-      id: 4,
-      title: vacancies("3.title"),
-      category: vacancies("3.category"),
-      location: vacancies("3.location"),
-      company: "AzTelco MMC",
-      locationType: vacancies("3.locType"),
-      type: vacancies("3.employmentType"),
-      logo: "/logos/aztelco.png", // Path to company logo
-      postedAt: vacancies("3.date"),
-    },
   ];
 
   const getVacancyData = (): VacancyDataModel | null => {
@@ -95,18 +73,14 @@ const CareersDetailPage = async ({
           locType: CareersMockData1("locType"),
           employmentType: CareersMockData1("employmentType"),
           date: CareersMockData1("date"),
-          vacancyDetail: [
-            CareersMockData1("vacancyDetail1"),
-            CareersMockData1("vacancyDetail2"),
-            CareersMockData1("vacancyDetail3"),
-            CareersMockData1("vacancyDetail4"),
-            CareersMockData1("vacancyDetail5"),
-            CareersMockData1("vacancyDetail6"),
-            CareersMockData1("vacancyDetail7"),
-            CareersMockData1("vacancyDetail8"),
-            CareersMockData1("vacancyDetail9"),
-            CareersMockData1("vacancyDetail10"),
-            CareersMockData1("vacancyDetail11"),
+          requiredSkills: [
+            CareersMockData1("requiredSkills1"),
+            CareersMockData1("requiredSkills2"),
+            CareersMockData1("requiredSkills3"),
+            CareersMockData1("requiredSkills4"),
+            CareersMockData1("requiredSkills5"),
+            CareersMockData1("requiredSkills6"),
+            CareersMockData1("requiredSkills7"),
           ],
           responsibilities: [
             CareersMockData1("responsibilities1"),
@@ -126,18 +100,17 @@ const CareersDetailPage = async ({
           locType: CareersMockData2("locType"),
           employmentType: CareersMockData2("employmentType"),
           date: CareersMockData2("date"),
-          vacancyDetail: [
-            CareersMockData2("vacancyDetail1"),
-            CareersMockData2("vacancyDetail2"),
-            CareersMockData2("vacancyDetail3"),
-            CareersMockData2("vacancyDetail4"),
-            CareersMockData2("vacancyDetail5"),
-            CareersMockData2("vacancyDetail6"),
-            CareersMockData2("vacancyDetail7"),
-            CareersMockData2("vacancyDetail8"),
-            CareersMockData2("vacancyDetail9"),
-            CareersMockData2("vacancyDetail10"),
-            CareersMockData2("vacancyDetail11"),
+          requiredSkills: [
+            CareersMockData2("requiredSkills1"),
+            CareersMockData2("requiredSkills2"),
+            CareersMockData2("requiredSkills3"),
+            CareersMockData2("requiredSkills4"),
+            CareersMockData2("requiredSkills5"),
+            CareersMockData2("requiredSkills6"),
+            CareersMockData2("requiredSkills7"),
+            CareersMockData2("requiredSkills8"),
+            CareersMockData2("requiredSkills9"),
+            CareersMockData2("requiredSkills10"),
           ],
           responsibilities: [
             CareersMockData2("responsibilities1"),
@@ -148,36 +121,6 @@ const CareersDetailPage = async ({
             CareersMockData2("responsibilities6"),
             CareersMockData2("responsibilities7"),
             CareersMockData2("responsibilities8"),
-          ],
-        };
-      case 3:
-        return {
-          id: 3,
-          title: CareersMockData3("vacancyTitle"),
-          desc: CareersMockData3("vacancyDesc"),
-          location: CareersMockData3("location"),
-          locType: CareersMockData3("locType"),
-          employmentType: CareersMockData3("employmentType"),
-          date: CareersMockData3("date"),
-          vacancyDetail: [
-            CareersMockData3("vacancyDetail1"),
-            CareersMockData3("vacancyDetail2"),
-            CareersMockData3("vacancyDetail3"),
-            CareersMockData3("vacancyDetail4"),
-            CareersMockData3("vacancyDetail5"),
-            CareersMockData3("vacancyDetail6"),
-            CareersMockData3("vacancyDetail7"),
-            CareersMockData3("vacancyDetail8"),
-          ],
-          responsibilities: [
-            CareersMockData3("responsibilities1"),
-            CareersMockData3("responsibilities2"),
-            CareersMockData3("responsibilities3"),
-            CareersMockData3("responsibilities4"),
-            CareersMockData3("responsibilities5"),
-            CareersMockData3("responsibilities6"),
-            CareersMockData3("responsibilities7"),
-            CareersMockData3("responsibilities8"),
           ],
         };
       default:
