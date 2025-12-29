@@ -7,19 +7,19 @@ import slugify from "slugify";
 type CareerCardProps = {
   title: string;
   location: string;
-  company: string;
-  type: string;
+  // company: string;
+  // type: string;
   id: number;
-  logo: string;
-  postedAt: string;
-  category: string;
-  locationType: string;
+  // logo: string;
+  // postedAt: string;
+  // category: string;
+  // locationType: string;
 };
 
 const CareerCard: React.FC<CareerCardProps> = ({ title, id, location }) => {
   const locale = useLocale();
   const t = useTranslations("HomePage");
-
+  console.log("id", id);
   return (
     <Link
       key={id}

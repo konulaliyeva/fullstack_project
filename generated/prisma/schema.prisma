@@ -1,0 +1,62 @@
+datasource db {
+  provider = "sqlite"
+}
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/prisma"
+}
+
+model User {
+  id       Int    @id @default(autoincrement())
+  username String @unique
+  password String
+}
+
+enum EmploymentType {
+  FULL_TIME
+  PART_TIME
+}
+
+enum JobType {
+  REMOTE
+  ON_SITE
+  HYBRID
+}
+
+model Vacancy {
+  id           Int                  @id @default(autoincrement())
+  createdAt    DateTime             @default(now())
+  translations VacancyTranslation[]
+  detail       VacancyDetail?
+}
+
+model VacancyTranslation {
+  id             Int      @id @default(autoincrement())
+  vacancy        Vacancy  @relation(fields: [vacancyId], references: [id])
+  vacancyId      Int
+  locale         String // 'az', 'ru', 'en'
+  title          String
+  jobDescription String
+  location       String
+  createdAt      DateTime @default(now())
+}
+
+model VacancyDetail {
+  id             Int                        @id @default(autoincrement())
+  employmentType EmploymentType
+  jobType        JobType
+  vacancyId      Int                        @unique
+  vacancy        Vacancy                    @relation(fields: [vacancyId], references: [id])
+  translations   VacancyDetailTranslation[]
+}
+
+model VacancyDetailTranslation {
+  id              Int           @id @default(autoincrement())
+  vacancyDetail   VacancyDetail @relation(fields: [vacancyDetailId], references: [id])
+  vacancyDetailId Int
+  locale          String // 'az', 'ru', 'en'
+  responsibilites String
+  requiredSkills  String
+  createdAt       DateTime      @default(now())
+}

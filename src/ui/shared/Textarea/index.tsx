@@ -1,6 +1,6 @@
 import { cn } from "@/core/utils/cn";
-import type { TextareaType } from "./teaxarea.type";
 import { TextareaVM } from "./textarea.vm";
+import { TextareaType } from "./textarea.type";
 
 const Textarea = ({
   label,

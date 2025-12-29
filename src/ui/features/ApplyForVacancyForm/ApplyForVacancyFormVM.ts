@@ -7,7 +7,7 @@ import { toast } from "react-toastify";
 import {
   ApplyForVacancyFormValues,
   applyForVacancySchema,
-} from "@/core/entites/home/schemas/formValidations/applyForVacancySchema";
+} from "@/core/entites/vacancy/schemas/applyForVacancySchema";
 
 export const ApplyForVacancyFormVM = () => {
   const t = useTranslations("CareersPage");

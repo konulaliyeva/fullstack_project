@@ -2,7 +2,7 @@ import { useDebounce } from "@/core/hooks/useDebounce";
 import { useUpdateEffect } from "@/core/hooks/useUpdateEffect";
 import { useState } from "react";
 import { FieldValues, UseFormReturn, useFormContext } from "react-hook-form";
-import type { TextareaVMType } from "./teaxarea.type";
+import { TextareaVMType } from "./textarea.type";
 
 export const TextareaVM = ({
   name,

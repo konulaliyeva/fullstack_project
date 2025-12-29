@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Remote"
+  },
+  {
+    "id": 2,
+    "name": "On-site"
+  },
+  {
+    "id": 3,
+    "name": "Hybrid"
+  }
+]

@@ -24,31 +24,31 @@ export const InputVM = ({
   const debouncedValue = useDebounce<string>(innerValue!, 500);
   const reg = !!methods ? { ...methods.register?.(name) } : undefined;
   const hasMethods = methods && methods.formState;
-useUpdateEffect(() => {
-  if (dirty && isDebounce && onDebounce) {
-    onDebounce(innerValue!);
-  }
-}, [debouncedValue]);
+  useUpdateEffect(() => {
+    if (dirty && isDebounce && onDebounce) {
+      onDebounce(innerValue!);
+    }
+  }, [debouncedValue]);
 
-const keyDownHandler = (e: KeyboardEvent<HTMLInputElement>) => {
-  if (type === "number" && ["e", "+"].includes(e.key)) {
-    e.preventDefault();
-  }
-};
+  const keyDownHandler = (e: KeyboardEvent<HTMLInputElement>) => {
+    if (type === "number" && ["e", "+"].includes(e.key)) {
+      e.preventDefault();
+    }
+  };
 
-const changeHandler = (e: ChangeEvent<HTMLInputElement>) => {
-  if (isDebounce) {
-    setInnerValue(e.target.value);
-  }
+  const changeHandler = (e: ChangeEvent<HTMLInputElement>) => {
+    if (isDebounce) {
+      setInnerValue(e.target.value);
+    }
 
-  if (!dirty) {
-    setDirty(true);
-  }
+    if (!dirty) {
+      setDirty(true);
+    }
 
-  if (onChange) {
-    onChange(e.target.value);
-  }
-};
+    if (onChange) {
+      onChange(e.target.value);
+    }
+  };
 
   return {
     reg,

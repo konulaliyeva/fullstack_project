@@ -5,8 +5,8 @@ import { ButtonVariantsEnum } from "@/data/enum/button_variants.enum";
 import Input from "@/ui/shared/Input";
 import Form from "@/ui/shared/Form";
 import Button from "@/ui/shared/Button";
-import TextArea from "@/ui/shared/Textarea";
 import { ContactUsFormVM } from "./contact_us.form.vm";
+import Textarea from "@/ui/shared/Textarea";
 
 const ContactUsForm = () => {
   const { methods, submitHandler, onSubmit, onError, t } = ContactUsFormVM();
@@ -30,7 +30,7 @@ const ContactUsForm = () => {
           label={t("writeYourEmail")}
         />
       </div>
-      <TextArea name="message" label={t("writeYourMessage")} />
+      <Textarea name="message" label={t("writeYourMessage")} />
       <Button
         variant={ButtonVariantsEnum.FILLED}
         className="relative group flex items-center gap-x-2 text-18px600 font-inter text-white"

@@ -1,6 +1,7 @@
 import CareerCard from "@/ui/components/CareerCard";
 import Pagination from "@/ui/shared/Pagination";
 import { getTranslations } from "next-intl/server";
+import ClientComponent from "./ClientComponent";
 
 const CareersPageContainer = async () => {
   const t = await getTranslations("CareersPage");
@@ -38,7 +39,7 @@ const CareersPageContainer = async () => {
         <p className="text-gray-500 font-inter text-20px500 mt-2 mb-16">
           {t("description")}
         </p>
-        <div className="grid grid-cols-4 max-mobile:grid-cols-1 max-tablet:grid-cols-1 max-laptop:grid-cols-2 gap-6 max-desktop:mb-32">
+        {/* <div className="grid grid-cols-4 max-mobile:grid-cols-1 max-tablet:grid-cols-1 max-laptop:grid-cols-2 gap-6 max-desktop:mb-32">
           {careers.map((job) => (
             <CareerCard
               key={job.id}
@@ -53,7 +54,8 @@ const CareersPageContainer = async () => {
               locationType={job.locationType}
             />
           ))}
-        </div>
+        </div> */}
+        <ClientComponent />
         <div className="mt-16 mb-28 hidden">
           <Pagination total={100} />
         </div>

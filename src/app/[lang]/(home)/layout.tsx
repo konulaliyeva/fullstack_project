@@ -8,9 +8,10 @@ import { ToastContainer } from "react-toastify";
 import { StoreProvider } from "@/core/providers/store.provider";
 import Header from "@/ui/containers/Header";
 import Footer from "@/ui/containers/Footer";
+import { ReactQueryProvider } from "./careers/react_rquery_provider";
 
 const inter = localFont({
-  src: "../../data/assets/fonts/Inter/static/regular.ttf",
+  src: "../../../data/assets/fonts/Inter/static/regular.ttf",
   // variable: "--font-inter",
   // display: "swap",
 });
@@ -48,11 +49,13 @@ export default async function MainLayout({
             zIndex={1600}
             showAtBottom={false}
           />
-          <StoreProvider>
-            <Header />
-            {children}
-            <Footer />
-          </StoreProvider>
+          <ReactQueryProvider>
+            <StoreProvider>
+              <Header />
+              {children}
+              <Footer />
+            </StoreProvider>
+          </ReactQueryProvider>
         </NextIntlClientProvider>
         <ToastContainer
           position="bottom-right"
